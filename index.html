@@ -10,38 +10,82 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Cartão de Visita</title>
+    <title>Menu de Links</title>
     <link rel="stylesheet" href="style.css" />
   </head>
 
   <body>
-    <div id="container">
-      <div id="profile">
-        <img
-          src="assets/profile.png"
-          alt="imagem de jaque almeida sorrindo, usando blusa preta e cabelo solto, fundo claro "
-        />
-        <h1>Jaqueline Almeida</h1>
-        <p>@jaque.almeid_</p>
+    <main>
+      <div id="container">
+        <div id="profile">
+          <img
+            src="assets/profile.png"
+            alt="imagem de jaque almeida sorrindo, usando blusa preta e cabelo solto, fundo claro "
+          />
+          <p>@jaque.almeid_</p>
+        </div>
+
+        <div id="switch" onclick="toggleMode()">
+          <button></button>
+          <span></span>
+        </div>
+
+        <nav>
+          <ul>
+            <li>
+              <a href="https://github.com/JaqueAlmeid4" target="_blank"
+                >Ver meus projetos no GitHub</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://www.linkedin.com/in/jaqueline-almeida-104b6725b/"
+                target="_blank"
+                >Conheça meu perfil profissional</a
+              >
+            </li>
+            <li>
+              <a href="https://jaquealmeid4.github.io/Curriculo" target="_blank"
+                >Meu currículo online</a
+              >
+            </li>
+            <li>
+              <a href="https://instagram.com/jaque.almeid_" target="_blank"
+                >Me siga no Instagram</a
+              >
+            </li>
+          </ul>
+        </nav>
       </div>
-    </div>
-    <ul>
-      <li>
-        <a href="https://github.com/JaqueAlmeid4" target="_blank">Ver meu portifólio</a>
 
-      <li><a href="https://www.linkedin.com/in/jaqueline-almeida-104b6725b/"target="_blank">Conheça meu perfil profissional</a></li>
+      <nav id="social-links">
+        <a href="https://github.com/JaqueAlmeid4" target="_blank">
+          <ion-icon name="logo-github"></ion-icon>
+        </a>
+        <a href="https://instagram.com/jaque.almeid_" target="_blank">
+          <ion-icon name="logo-instagram"></ion-icon>
+        </a>
+        <a
+          href="https://www.linkedin.com/in/jaqueline-almeida-104b6725b/"
+          target="_blank"
+        >
+          <ion-icon name="logo-linkedin"></ion-icon>
+        </a>
+      </nav>
+    </main>
 
-      <li><a href="https://instagram.com/jaque.almeid_" target="_blank">Me siga no Instagram</a></li>
-      </li>
-    </ul>
+    <footer>
+      <p>2026 Jaqueline Almeida Santos</p>
+    </footer>
 
-    <div id="social-links"> 
-      <a href="https://github.com/JaqueAlmeid4" target="_blank">
-        <ion-icon name="logo-github"></ion-icon>
-      </a>
-    </div>
-    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
-<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
-
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+    <script src="script.js"></script>
   </body>
 </html>
